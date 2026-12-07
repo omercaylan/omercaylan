@@ -96,14 +96,18 @@ I use GitHub as a personal engineering workshop — a place to experiment, inves
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=omercaylan&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;bg_color=172B2A&amp;title_color=82D4C5&amp;text_color=F5F0DE&amp;icon_color=D19A87&amp;hide_rank=true" alt="GitHub contribution statistics" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omercaylan&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&amp;bg_color=172B2A&amp;title_color=82D4C5&amp;text_color=F5F0DE&amp;icon_color=D19A87" alt="Languages in public repositories" height="150" />
+<img src="https://github-stats-extended.vercel.app/api?username=omercaylan&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;bg_color=172B2A&amp;title_color=82D4C5&amp;text_color=F5F0DE&amp;icon_color=D19A87&amp;hide_rank=true" alt="GitHub contribution statistics" height="150" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=omercaylan&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&amp;bg_color=172B2A&amp;title_color=82D4C5&amp;text_color=F5F0DE&amp;icon_color=D19A87" alt="Languages in public repositories" height="150" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omercaylan&amp;bg_color=172B2A&amp;color=B4C7BF&amp;line=82D4C5&amp;point=D19A87&amp;hide_border=true&amp;area=true&amp;area_color=326B65" alt="GitHub contribution activity graph" width="100%" />
+<a href="https://github.com/omercaylan?tab=overview"><img src="https://ghchart.rshah.org/326B65/omercaylan" alt="GitHub contribution calendar" width="100%" /></a>
+
+</div>
+
+<div align="center">
 
 <img src="https://streak-stats.demolab.com/?user=omercaylan&amp;background=172B2A&amp;ring=82D4C5&amp;fire=71A6A0&amp;currStreakLabel=82D4C5&amp;currStreakNum=F8FAFC&amp;sideNums=F5F0DE&amp;sideLabels=B4C7BF&amp;dates=B4C7BF&amp;hide_border=true" alt="GitHub contribution streak" width="60%" />
 
